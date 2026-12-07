@@ -1,0 +1,26 @@
+AGENT DE NETTOYAGE DE DONNÉES CLIENTS (version locale, sans IA)
+================================================================
+
+1. Installer Python (une seule fois) : https://www.python.org/downloads/
+   Sous Windows, cochez « Add Python to PATH » pendant l'installation.
+
+2. Lancer l'application :
+   - Windows : double-cliquez sur lancer_windows.bat
+   - Mac     : double-cliquez sur lancer_mac.command
+   - Ou dans un terminal, dans ce dossier :
+       pip install -r requirements.txt
+       python -m streamlit run app_nettoyage.py
+
+   La première fois, Internet est nécessaire pour installer les paquets.
+   Ensuite, l'application fonctionne sans connexion : vos données restent sur votre ordinateur.
+
+3. L'application s'ouvre dans votre navigateur (http://localhost:8501).
+   Pour l'arrêter : fermez la fenêtre noire du terminal (ou Ctrl + C).
+
+Fichiers :
+- app_nettoyage.py       l'interface (Streamlit)
+- moteur_nettoyage.py    les règles de nettoyage et l'assistant (modifiable)
+- exemple_clients.xlsx   un fichier de test avec des données fictives
+- .streamlit/config.toml les couleurs de l'application
+
+Phrases comprises par l'assistant : écrivez « aide » dans l'application.
